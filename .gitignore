@@ -1,0 +1,12 @@
+*
+!*/
+!*.c
+!*.h
+!*.cpp
+!*.asm
+!*.inc
+!*.txt
+!*.md
+!*.png
+!Makefile
+!.gitignore
