@@ -26,4 +26,14 @@ Worksheet 2
 
 <img width="769" height="231" alt="image" src="https://github.com/user-attachments/assets/0cd70140-69f9-454a-8b36-e6750b82d246" />
 
+<img width="1863" height="366" alt="image" src="https://github.com/user-attachments/assets/486a369f-3235-48d3-9bf6-690c6cb8226d" />
+
+<img width="616" height="581" alt="image" src="https://github.com/user-attachments/assets/b5f27b9e-e43d-457c-b656-03b391f9475f" />
+
+<img width="1904" height="361" alt="image" src="https://github.com/user-attachments/assets/0037ff3f-5533-4902-829f-8b3f4d3171d7" />
+
+<img width="740" height="589" alt="image" src="https://github.com/user-attachments/assets/fe15f39c-1867-4a0c-aafb-c4f376103bee" />
+
+<img width="759" height="587" alt="image" src="https://github.com/user-attachments/assets/a5bda84e-5574-4183-911d-77e92a21a255" />
+
 
