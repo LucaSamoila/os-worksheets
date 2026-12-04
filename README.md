@@ -22,5 +22,8 @@ Worksheet 2
 
 <img width="573" height="474" alt="image" src="https://github.com/user-attachments/assets/f6584a90-ee3d-4a68-8d0f-96ca82a2abc3" />
 
+<img width="1212" height="354" alt="image" src="https://github.com/user-attachments/assets/fcffabc7-ec43-4c80-b555-b1533a3239e1" />
+
+<img width="769" height="231" alt="image" src="https://github.com/user-attachments/assets/0cd70140-69f9-454a-8b36-e6750b82d246" />
 
 
