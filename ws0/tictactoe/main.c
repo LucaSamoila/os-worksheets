@@ -13,7 +13,7 @@ int main(void) {
         printf("Player %c, choose a square (1-9): ", player);
 
         if (fgets(line, sizeof line, stdin) == NULL) {
-            return 0;ssh your.name@live.uwe.ac.uk@csctcloud.uwe.ac.uk
+            return 0;
         }
 
         int pos;
