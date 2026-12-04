@@ -16,7 +16,11 @@ Worksheet 2
 
 <img width="1306" height="130" alt="image" src="https://github.com/user-attachments/assets/e0aad5f6-0a8b-40e1-a638-f1beab625627" />
 
-<img width="1002" height="708" alt="image" src="https://github.com/user-attachments/assets/01a58855-7fc9-47a9-8716-7be6654513d5" />
+<img width="631" height="95" alt="image" src="https://github.com/user-attachments/assets/4d2041ee-e858-4ff7-8c57-56e8af295c4d" />
+
+<img width="1439" height="162" alt="image" src="https://github.com/user-attachments/assets/3e3ac9ea-8738-427e-90cd-3da039e8ffa6" />
+
+<img width="573" height="474" alt="image" src="https://github.com/user-attachments/assets/f6584a90-ee3d-4a68-8d0f-96ca82a2abc3" />
 
 
 
