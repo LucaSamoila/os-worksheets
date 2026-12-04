@@ -13,6 +13,13 @@ This worksheet was about getting comfortable with C pointers again and with comp
 
 <img width="560" height="402" alt="image" src="https://github.com/user-attachments/assets/4b4fee95-0484-4473-8982-1a7644a2ae2c" />
 
+### Task 2: TicTacToe
+
+The game is split across three files in `ws0/tictactoe`: `board.h` (the `Board` struct and function declarations, with include guards), `board.c` (the board logic) and `main.c` (the game loop). Every function in `board.c` takes a `Board *`, which is where the pointers come in. The board is passed by address so the functions change the real board instead of a copy, and the ones that only read it take a `const Board *`.
+
+`board_winner` checks the eight winning lines (three rows, three columns, two diagonals) against a table of cell indexes, and `main.c` reads each move with `fgets` and `sscanf` so that typing something invalid just asks again. The screenshot shows a game where X took the diagonal (squares 1, 5 and 9) and the program announced the winner.
+
+<img width="1099" height="934" alt="image" src="https://github.com/user-attachments/assets/21643fc8-6651-4cb6-9e19-77f9da0f44ba" />
 
 ## Worksheet 1
 
