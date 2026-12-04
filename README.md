@@ -1,2 +1,22 @@
-# os-worksheets
-All of my (Luca Samoila) worksheets and readme file required for my operating systems assessment.
+# Luca Samoila [25061003] - Worksheets 0, 1 & 2 (Parts 1 & 2)
+
+Worksheet 0
+
+Worksheet 1
+
+Worksheet 2
+
+<img width="626" height="126" alt="image" src="https://github.com/user-attachments/assets/702bce75-359c-4ff9-9ba7-bb8514476c0f" />
+
+<img width="1122" height="209" alt="image" src="https://github.com/user-attachments/assets/d125da05-853b-4211-8ef9-0fd61383b761" />
+
+<img width="632" height="587" alt="image" src="https://github.com/user-attachments/assets/29fc5540-65f5-48f6-ae1e-18aa8630fc85" />
+
+<img width="815" height="66" alt="image" src="https://github.com/user-attachments/assets/764a511b-eb6e-4be9-924b-62a8110f07b7" />
+
+<img width="1306" height="130" alt="image" src="https://github.com/user-attachments/assets/e0aad5f6-0a8b-40e1-a638-f1beab625627" />
+
+<img width="1002" height="708" alt="image" src="https://github.com/user-attachments/assets/01a58855-7fc9-47a9-8716-7be6654513d5" />
+
+
+
