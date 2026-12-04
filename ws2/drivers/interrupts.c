@@ -1,13 +1,13 @@
 #include "drivers/interrupts.h"
 #include "drivers/pic.h"
 #include "drivers/io.h"
-#include "drivers/frame_buffer.h"
+#include "drivers/input.h"
 #include "drivers/keyboard.h"
 
 #define INTERRUPTS_DESCRIPTOR_COUNT 256
 #define INTERRUPTS_KEYBOARD 33
 #define KEYBOARD_STATUS_PORT 0x64
-#define SCAN_CODE_ESCAPE 0x01
+#define KEYBOARD_DATA_PORT 0x60
 
 struct IDTDescriptor idt_descriptors[INTERRUPTS_DESCRIPTOR_COUNT];
 struct IDT idt;
@@ -37,6 +37,10 @@ void interrupts_install_idt(void)
     load_idt((u32int) &idt);
 
     pic_remap(PIC_1_OFFSET, PIC_2_OFFSET);
+
+    while (inb(KEYBOARD_STATUS_PORT) & 1) {
+        inb(KEYBOARD_DATA_PORT);
+    }
 }
 
 void interrupt_handler(__attribute__((unused)) struct cpu_state cpu,
@@ -53,17 +57,9 @@ void interrupt_handler(__attribute__((unused)) struct cpu_state cpu,
             if (input & 0x80) {
                 continue;
             }
-            if (input == SCAN_CODE_ESCAPE) {
-                fb_clear();
-                continue;
-            }
             ascii = keyboard_scan_code_to_ascii(input);
-            if (ascii == '\b') {
-                fb_backspace();
-            } else if (ascii == '\n') {
-                fb_newline();
-            } else if (ascii != 0) {
-                fb_write_char((char) ascii);
+            if (ascii != 0) {
+                input_put((char) ascii);
             }
         }
         pic_acknowledge(interrupt);
