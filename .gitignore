@@ -4,9 +4,13 @@
 !*.h
 !*.cpp
 !*.asm
+!*.s
+!*.ld
+!*.lst
 !*.inc
 !*.txt
 !*.md
 !*.png
 !Makefile
 !.gitignore
+logQ.txt
