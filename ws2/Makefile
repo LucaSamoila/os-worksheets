@@ -1,7 +1,7 @@
 SHELL   = /bin/bash
 PORT   := $(shell echo $$((40000 + $$(id -u) % 20000)))
 
-OBJECTS = source/loader.o source/kmain.o
+OBJECTS = source/loader.o source/kmain.o source/io.o drivers/frame_buffer.o
 
 CC      = gcc
 CFLAGS  = -I. -m32 -fno-pie -nostdlib -nostdinc -fno-builtin -fno-stack-protector \
